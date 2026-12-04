@@ -1,0 +1,8 @@
+.env
+.env.*
+.wrangler/
+node_modules/
+# ElevenLabs dubbing (no longer used)
+assets/vozes/
+# raw photos of real people
+personagens/
